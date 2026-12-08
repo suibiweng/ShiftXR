@@ -1,0 +1,14 @@
+
+# Unity generated files and local credentials
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Bb]uilds/
+*.csproj
+*.sln
+Assets/Resources/Secrets/
+Assets/Resources/Secrets.meta
+1.apk
+GARRA_BurstDebugInformation_DoNotShip
